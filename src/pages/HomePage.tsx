@@ -56,7 +56,7 @@ function HomePage() {
         </div>
         <img
           className="about-photo"
-          src="/images/workstation.png"
+          src="/images/home/workstation.png"
           alt="Imagem de ambiente de trabalho"
         />
       </section>

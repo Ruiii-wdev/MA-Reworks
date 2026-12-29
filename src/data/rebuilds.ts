@@ -10,6 +10,6 @@ export const rebuilds: Rebuild[] = [
     status: 'in-progress',
     summary:
       'Carro de leilão com danos na frente. Motor intacto, carroçaria a ser alinhada.',
-    image: '/images/812.jpg',
+    image: '/images/garage/ferrari-812/812.jpg',
   },
 ]

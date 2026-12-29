@@ -128,7 +128,7 @@ body {
   position: absolute;
   inset: 0;
 
-  background: url('/images/bugatti2.jpg') center 60% / cover no-repeat 
+  background: url('/images/home/bugatti2.jpg') center 60% / cover no-repeat 
   #111;
   animation: home-background-animation 2.5s ease-out forwards;
 }
@@ -622,6 +622,373 @@ body {
   margin: 0;
   font-size: 0.85rem;
   color: var(--muted);
+}
+
+.garage-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.garage-empty {
+  margin: 2rem 0 0;
+  color: var(--muted);
+}
+
+.car-page {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 7.5rem 1.5rem 4rem;
+}
+
+.car-page-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.car-page-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(16rem, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.car-page-photos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.car-page-stage {
+  position: relative;
+}
+
+.car-page-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 14px;
+  background: #161616;
+  cursor: zoom-in;
+}
+
+.car-page-expand {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--cream);
+  font-size: 1.05rem;
+  pointer-events: none;
+}
+
+.car-page-media img {
+  width: 100%;
+  height: min(70vh, 36rem);
+  object-fit: cover;
+  transform: scale(var(--image-zoom, 1));
+  display: block;
+}
+
+.car-page-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--cream);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.car-page-arrow:hover {
+  background: rgba(201, 162, 39, 0.85);
+  color: #111;
+}
+
+.car-page-arrow-prev {
+  left: 0.75rem;
+}
+
+.car-page-arrow-next {
+  right: 0.75rem;
+}
+
+.car-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 4.5rem;
+  background: rgba(8, 8, 8, 0.42);
+  cursor: zoom-out;
+}
+
+.car-lightbox-image {
+  max-width: min(78vw, 56rem);
+  max-height: 86vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.45);
+  cursor: default;
+}
+
+.car-lightbox-close {
+  position: absolute;
+  top: 1.1rem;
+  right: 1.1rem;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--cream);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.car-lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--cream);
+  font-size: 1.6rem;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.car-lightbox-arrow-prev {
+  left: 1.1rem;
+}
+
+.car-lightbox-arrow-next {
+  right: 1.1rem;
+}
+
+.car-page-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.car-page-thumb {
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #161616;
+  width: 5.25rem;
+  height: 3.75rem;
+  cursor: pointer;
+}
+
+.car-page-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.car-page-thumb.is-active {
+  border-color: var(--gold);
+}
+
+.car-page-info {
+  padding-top: 0.25rem;
+}
+
+.car-page-brand {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.car-page h1 {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.car-page-subtitle {
+  margin: 0.5rem 0 1.75rem;
+  color: var(--muted);
+}
+
+.car-page-specs {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.car-page-spec {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.25);
+}
+
+.car-page-spec dt {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.car-page-spec dd {
+  margin: 0;
+  color: var(--cream);
+}
+
+.car-tech {
+  margin-top: 3.5rem;
+}
+
+.car-tech-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.car-tech-title::after {
+  content: '';
+  width: 2.5rem;
+  height: 2px;
+  background: var(--gold);
+}
+
+.car-tech-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.85rem;
+}
+
+.car-tech-card {
+  background: #121212;
+  border: 1px solid rgba(201, 162, 39, 0.18);
+  border-radius: 12px;
+  padding: 1rem 1rem 1.15rem;
+}
+
+.car-tech-number {
+  margin: 0 0 0.45rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+
+.car-tech-number::after {
+  content: '';
+  display: block;
+  width: 1.15rem;
+  height: 2px;
+  margin-top: 0.35rem;
+  background: var(--gold);
+}
+
+.car-tech-icon {
+  display: block;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: 0.5rem auto 0.7rem;
+  object-fit: contain;
+}
+
+.car-tech-icon-rpm,
+.car-tech-icon-drivetrain {
+  width: 4.6rem;
+  height: 4.6rem;
+}
+
+.car-tech-label {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.car-tech-value {
+  margin: 0.2rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--cream);
+}
+
+.car-tech-note {
+  margin: 0.2rem 0 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+@media (max-width: 1100px) {
+  .car-tech-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .car-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .car-page-media img {
+    height: 18rem;
+  }
+
+  .car-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 
